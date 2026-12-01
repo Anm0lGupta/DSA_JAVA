@@ -430,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/0940-distinct-subsequences-ii) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1392-longest-happy-prefix](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/1392-longest-happy-prefix) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1768-merge-strings-alternately](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/1768-merge-strings-alternately) |
@@ -484,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/0214-shortest-palindrome) |
 | [0796-rotate-string](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/0796-rotate-string) |
+| [1392-longest-happy-prefix](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/1392-longest-happy-prefix) |
 ## Binary Search
 |  |
 | ------- |
@@ -766,6 +768,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0214-shortest-palindrome](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/0214-shortest-palindrome) |
 | [0705-design-hashset](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/0706-design-hashmap) |
+| [1392-longest-happy-prefix](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/1392-longest-happy-prefix) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -778,12 +781,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/0214-shortest-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/1392-longest-happy-prefix) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/0214-shortest-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/1392-longest-happy-prefix) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/0214-shortest-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/Anm0lGupta/DSA_JAVA/tree/master/1392-longest-happy-prefix) |
 <!---LeetCode Topics End-->
