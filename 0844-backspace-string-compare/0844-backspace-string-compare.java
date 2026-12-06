@@ -1,29 +1,46 @@
 class Solution {
     public boolean backspaceCompare(String s, String t) {
-        StringBuilder Sb1 = new StringBuilder();
-        for(char c : s.toCharArray())
-        {
-            if(c != '#')
-            {
-                Sb1.append(c);
+        int i = s.length() - 1;
+        int j = t.length() - 1;
+        int skipS = 0;
+        int skipT = 0;
+
+        while (i >= 0 || j >= 0) {
+            while (i >= 0) {
+                if (s.charAt(i) == '#') {
+                    skipS++;
+                    i--;
+                } else if (skipS > 0) {
+                    skipS--;
+                    i--;
+                } else {
+                    break;
+                }
             }
-            else if(Sb1.length() > 0)
-            {
-                Sb1.deleteCharAt(Sb1.length() - 1);
+
+            while (j >= 0) {
+                if (t.charAt(j) == '#') {
+                    skipT++;
+                    j--;
+                } else if (skipT > 0) {
+                    skipT--;
+                    j--;
+                } else {
+                    break;
+                }
             }
+
+            if (i >= 0 && j >= 0 && s.charAt(i) != t.charAt(j)) {
+                return false;
+            }
+            if ((i >= 0) != (j >= 0)) {
+                return false;
+            }
+
+            i--;
+            j--;
         }
-        StringBuilder Sb2 = new StringBuilder();
-        for(char c : t.toCharArray())
-        {
-            if(c != '#')
-            {
-                Sb2.append(c);
-            }
-            else if(Sb2.length() > 0)
-            {
-                Sb2.deleteCharAt(Sb2.length() - 1);
-            }
-        }
-        return Sb1.toString().equals(Sb2.toString());
+
+        return true;
     }
 }
