@@ -1,46 +1,50 @@
 class WordDictionary {
-    private static class TrieNode {
+    static class TrieNode{
         TrieNode[] children = new TrieNode[26];
         boolean isEndOfWord;
     }
     private final TrieNode root;
-
     public WordDictionary() {
         root = new TrieNode();
     }
-
+    
     public void addWord(String word) {
         TrieNode curr = root;
-        for (int i = 0; i < word.length(); i++) {
+        for(int i=0; i<word.length(); i++)
+        {
             int idx = word.charAt(i) - 'a';
-            if (curr.children[idx] == null) {
+            if(curr.children[idx] == null)
+            {
                 curr.children[idx] = new TrieNode();
             }
             curr = curr.children[idx];
         }
-        curr.isEndOfWord = true;       
+        curr.isEndOfWord = true;
     }
     
     public boolean search(String word) {
         return dfs(word, 0, root);
     }
-    private boolean dfs(String word, int index, TrieNode curr) {
-        if (index == word.length()) {
+    private boolean dfs(String word, int index, TrieNode curr)
+    {
+        if(index == word.length())
+        {
             return curr.isEndOfWord;
         }
-
         char ch = word.charAt(index);
-
-        if (ch != '.') {
+        if(ch != '.')
+        {
             int idx = ch - 'a';
-            if (curr.children[idx] == null) {
+            if(curr.children[idx] == null)
+            {
                 return false;
             }
-            return dfs(word, index + 1, curr.children[idx]);
+            return dfs(word, index+1, curr.children[idx]);
         }
-
-        for (TrieNode child : curr.children) {
-            if (child != null && dfs(word, index + 1, child)) {
+        for(TrieNode child : curr.children)
+        {
+            if(child != null && dfs(word, index+1, child))
+            {
                 return true;
             }
         }
